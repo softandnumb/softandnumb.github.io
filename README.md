@@ -19,7 +19,7 @@ To upload your own file, use a CSV with these exact 9 column headers:
 `sku,region,supplier,planned_lead_days,actual_lead_days,on_time_in_full,on_hand,daily_demand,unit_cost`
 
 ## Built With
-- HTML, CSS, JavaScript
+- HTML
 - Chart.js
 - GitHub Pages
 - GitHub Copilot
