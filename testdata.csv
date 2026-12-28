@@ -1,0 +1,9 @@
+sku,region,supplier,planned_lead_days,actual_lead_days,on_time_in_full,on_hand,daily_demand,unit_cost
+MUG-01,South,LoneStar Ceramics,7,7,1,420,25,6.50
+MUG-02,West,Pacific Goods,10,14,0,110,18,7.00
+BOT-01,Midwest,Heartland Pack,5,6,1,600,40,4.25
+BAG-01,Northeast,Harbor Textiles,12,12,1,95,12,18.00
+LAM-01,West,Cascade Lighting,14,21,0,40,6,34.00
+PEN-01,South,Gulf Office,4,4,1,1200,75,1.10
+BOX-01,Midwest,Prairie Cartons,6,9,0,180,32,2.40
+MAT-01,Northeast,Metro Home,8,8,1,210,15,14.50
